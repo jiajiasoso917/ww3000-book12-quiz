@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 13 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 13 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L13 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L13";
+const LESSON_NUM = 13;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Seanad ju red Mackenzie to take practice SAT s until he was perfectly comfortable with the format of the test.", "o": ["begged", "implored", "advised", "forced"], "a": 2}, {"q": "Find a SYNONYM for each bold word. After months of consideration, Ellie remained equivocal about whether to go to a local college or one in another state.", "o": ["undecided", "adamant", "nervous", "unconcerned"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Scientists believe that radical climate shifts extirpated the dinosaurs.", "o": ["relocated", "enervated", "destroyed", "adapted"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Cynthia's inability to remember the names of the people she meets is a foible in her otherwise gracious personality.", "o": ["quirk", "enhancement", "trait", "flaw"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Lorenzo made arrangements to appease his creditors for the moment, but he was insolvent and needed to liquidate his assets to settle his debts.", "o": ["stingy", "bankrupt", "unlucky", "defaulting"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Fans who visit the graves of their idols should take care not to desecrate those places of repose.", "o": ["vandalize", "respect", "violate", "disturb"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The fact that Casey was unfamiliar with the symphonies of Schubert revealed him to be a dilettante when it came to classical music.", "o": ["expert", "novice", "impostor", "dabbler"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Archaeologists have exhumed ancient mummies in North and South America, Europe, Asia, and Africa.", "o": ["studied", "located", "uncovered", "buried"], "a": 3}, {"q": "Find an ANTONYM for each bold word. While the family waited for the test results, Debbie adopted a jocose attitude to keep everyone's spirits up.", "o": ["morose", "sarcastic", "silly", "pessimistic"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Jonah attempted to propitiate the neighbor's hound with offerings of rawhide bones.", "o": ["befriend", "enrage", "appease", "annoy"], "a": 1}, {"q": "When two things a but, what do they share?", "o": ["an origin", "a border", "a climate", "a favor"], "a": 1}, {"q": "With which sense will you usually descry something?", "o": ["sight", "touch", "smell", "taste"], "a": 0}, {"q": "To equivocate is to do what with your position?", "o": ["announce it", "deny it", "obscure it", "clarify it"], "a": 2}, {"q": "For what do you use a portal? to gain entry", "o": ["to gather information", "to store valuables", "to carry things", "Which of the following is one of your"], "a": 0}, {"q": "progenitors?", "o": ["your sister", "your grandfather", "your aunt", "your cousin"], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 7 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 7 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L7 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L7";
+const LESSON_NUM = 7;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. The Spanish Inquisition attempted to force religious minorities to abjure their faiths.", "o": ["ridicule", "reveal", "renounce", "proclaim"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Emily Post is the exemplar of polite behavior.", "o": ["model", "opposite", "arbiter", "illustrator"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Though it is gaining popularity, the proposal to shift to a twelve-month school year will cause invidious debate.", "o": ["thoughtful", "bitter", "patient", "rational"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Curry powder is a melange of spices and herbs.", "o": ["recipe", "flavoring", "treatment", "mixture"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Three-quarters of the 50 states must ratify an amendment for the new law to be added to the United States Constitution.", "o": ["approve", "debate", "acknowledge", "reject"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The council's plan to revitalize the downtown area, while well-intentioned, was too amorphous to be put into practice.", "o": ["distinct", "vague", "broad", "complicated"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Reading Marcel Proust's seven-volume In Search of Lost Time is a herculean task.", "o": ["invigorating", "daunting", "enormous", "easy"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Although cars are now sold that can run on fuel and electricity, powering automobiles completely with electricity is still an inchoate technology.", "o": ["imaginary", "mature", "primitive", "evolving"], "a": 1}, {"q": "Find an ANTONYM for each bold word. In stereotypes of western movies, the nefarious villain wears a black hat.", "o": ["conniving", "secondary", "respectable", "unfavorable"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Small wildfires are easily subsumed into larger, more dangerous ones.", "o": ["splintered", "absorbed", "included", "listed"], "a": 0}, {"q": "What does a person's animus do?", "o": ["dream", "influence", "remember", "learn"], "a": 1}, {"q": "Which of the following is the best example of a dichotomy?", "o": ["night and day", "yellow and green", "coffee and tea", "ocean and sand"], "a": 0}, {"q": "Which of the following is a nihilistic belief?", "o": ["Life is a journey.", "Life is pain.", "Life is beautiful.", "Life is meaningless."], "a": 3}, {"q": "Which of the following is least likely to be variegated?", "o": ["cars in a lot", "grains of salt", "fields of wildflowers", "works in a gallery"], "a": 1}, {"q": "To vitiate is to do what?", "o": ["decide", "lie", "weaken", "invigorate"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

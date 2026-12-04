@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 1 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 1 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L1 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L1";
+const LESSON_NUM = 1;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Greg worked hard all year, hoping to be the graduate chosen to give the valedictory.", "o": ["frequenters", "employees", "boycotters", "students"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Susan insisted that she prefers linen napkins because they are more bibulous than paper napkins, not because she is a snob.", "o": ["classy", "absorbent", "permanent", "delicate"], "a": 1}, {"q": "Find a SYNONYM for each bold word. The children's writer searched for years for an illustrator to delineate her characters the way she imagined them.", "o": ["describe", "draw", "understand", "animate"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Marla doubted the psychic possessed true prescience, but she enjoyed having her fortune told nonetheless.", "o": ["understanding", "compassion", "answers", "foresight"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Though Dan cited several plausible reasons for quitting the team, Jeanne's trenchant attack on his excuses forced him to admit that his real reason was his insecurity.", "o": ["perceptive", "angry", "mean", "gentle"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Two high-school clubs, Students for Breathable Air and Students for Drinkable Water, coalesced into Students for a Clean Environment.", "o": ["joined", "splintered", "transformed", "evolved"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Keith complained that the obdurate puppy was untrainable, but Heather suspected that he just needed more attention.", "o": ["adorable", "stubborn", "obedient", "malevolent"], "a": 2}, {"q": "Find an ANTONYM for each bold word. With the opening of the play fast approaching, the costume designers kept up their sedulous attention to every detail.", "o": ["thrilling", "tedious", "diligent", "careless"], "a": 3}, {"q": "Find an ANTONYM for each bold word. The editor published a heartfelt encomium for the work of the Red Cross on the organization's centennial.", "o": ["condemnation", "tribute", "advertisement", "testimonial"], "a": 0}, {"q": "Find an ANTONYM for each bold word. \"All passengers must attend the lifeboat drill,\" declaimed the cruise captain.", "o": ["announced", "whispered", "avowed", "shouted"], "a": 1}, {"q": "When are valedictory remarks most likely to be made?", "o": ["at a graduation", "at a wedding", "at a birthday", "at a funeral"], "a": 0}, {"q": "Which of the following is most likely to engage in demagoguery?", "o": ["a teacher", "an accountant", "a designer", "a politician"], "a": 3}, {"q": "In which of the following people would you be most likely to discover obduracy?", "o": ["a coach", "a reporter", "a bully", "a babysitter"], "a": 2}, {"q": "Where are you most likely to find a protagonist?", "o": ["in a courtroom", "in a novel", "in a gym", "in an airplane"], "a": 1}, {"q": "Which of the following is least likely to be described as a utopia?", "o": ["a cattle ranch", "a mountain chalet", "a jail cell", "a beach house"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

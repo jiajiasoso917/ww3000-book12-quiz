@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 10 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 10 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L10 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L10";
+const LESSON_NUM = 10;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. The home economics class was impressed with Stephen's acumen when it came to planning balanced, exotic meals on such a limited student budget.", "o": ["success", "cleverness", "frustration", "predictability"], "a": 1}, {"q": "Find a SYNONYM for each bold word. William had a dictum for every situation, from \"out of sight, out of mind\" to \"absence makes the heart grow fonder\"", "o": ["moral", "answer", "saying", "joke"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The twin brothers dealt with having to share each other's space by establishing demarcations everywhere.", "o": ["schedules", "rules", "limits", "boundaries"], "a": 3}, {"q": "Find a SYNONYM for each bold word. She tried to be gracious to her sister's date, but she found him so vacuous that it was hard to take him seriously.", "o": ["arrogant", "unintelligent", "comical", "earnest"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Maura's wraith like appearance when she returned from the Arctic alarmed her family.", "o": ["ghostly", "robust", "sickly", "trendy"], "a": 0}, {"q": "Find an ANTONYM for each bold word. When Ali's cell phone interrupted the class, the teacher chastened him by answering it and chatting with his friend.", "o": ["disciplined", "embarrassed", "encouraged", "corrected"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Lydia is a good student in every subject, but her forte is chemistry.", "o": ["favorite", "weakness", "talent", "passion"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Anton looked forward to the summer after graduation, when he planned to spend a few peripatetic months in South America.", "o": ["exciting", "nomadic", "leisurely", "stationary"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Dashiell looked forward to visits from his prodigal aunt because she was always happy to indulge his every desire.", "o": ["frugal", "wealthy", "childish", "stern"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Jae sok missed his erstwhile college environment.", "o": ["childish", "current", "reckless", "sophisticated"], "a": 1}, {"q": "Apotheosis relates to giving something what status?", "o": ["adult", "marital", "professional", "divine"], "a": 3}, {"q": "Of which of the following is a person most likely to be a habitué?", "o": ["music", "restaurants", "actors", "comics"], "a": 1}, {"q": "What is a person who is nonplussed without?", "o": ["a job", "education", "words", "friends"], "a": 2}, {"q": "Through what means does a sycophant try to win favor?", "o": ["intimidation", "blackmail", "flattery", "generosity"], "a": 2}, {"q": "Which of the following best describes a wraith?", "o": ["shadowy", "scary", "mysterious", "devilish"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

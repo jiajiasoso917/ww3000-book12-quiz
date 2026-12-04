@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 3 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 3 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L3 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L3";
+const LESSON_NUM = 3;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Campus insomniacs shared a certain camaraderie as denizens of the all-night coffee shop in the student union.", "o": ["frequent ers", "employees", "boycott ers", "students"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Grandma Jacobs, with her words of wisdom, is clearly the doyenne of our family.", "o": ["enemy", "friend", "elder", "junior"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Ron, the class statistics savant, became very popular as the due date for the final projects approached.", "o": ["researcher", "clown", "teacher", "expert"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Marissa suspected that Harry was a charlatan when he claimed he had toured as a rock star in England but said he'd forgotten how to play the guitar.", "o": ["liar", "genius", "fool", "idiot"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Beth ordered the nostrum to cure her cold even though it was not guaranteed.", "o": ["course", "instrument", "appliance", "treatment"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Because he often ate dessert with every meal of the day, Kheang could hardly be accused of being an ascetic.", "o": ["hedonist", "egotist", "realist", "idealist"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Finding the perfect green outfit for St. Patrick's Day is a perennial problem for Meg.", "o": ["occasional", "constant", "recurring", "minor"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Getting plenty of rest and fluids will have a beneficent effect on someone suffering from the flu.", "o": ["healthful", "enjoyable", "detrimental", "humbling"], "a": 2}, {"q": "Find an ANTONYM for each bold word. I was fascinated by the local flora when I visited New Zealand.", "o": ["delicacies", "accent", "plants", "fauna"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Vicki's superstitions were surprisingly antediluvian for one so young.", "o": ["modern", "traditional", "inventive", "complicated"], "a": 0}, {"q": "As formerly used in dentistry, what does amalgam contain?", "o": ["mercury", "Novocain", "ivory", "lead"], "a": 0}, {"q": "Which of the following best describes a doyen?", "o": ["easy", "popular", "best", "old"], "a": 3}, {"q": "To imbibe a process is to take it in how?", "o": ["mentally", "literally", "figuratively", "deliberately"], "a": 0}, {"q": "Which of the following is most likely to be described as a perennial?", "o": ["a hummingbird", "an emerald", "a painting", "a rosebush"], "a": 3}, {"q": "What are you most likely to buy from an apothecary?", "o": ["ice cream", "music", "medicine", "flowers"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

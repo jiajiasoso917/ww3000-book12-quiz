@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 16 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 16 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L16 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L16";
+const LESSON_NUM = 16;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Tasneem's fear of an apocalyptic future if she does poorly on the SAT seems a little melodramatic to her friends.", "o": ["unhappy", "charmed", "disastrous", "fulfilling"], "a": 2}, {"q": "Find a SYNONYM for each bold word. For Rudy's birthday celebration, Heath and Val concocted a concatenation of mental and physical challenges culminating in an awards ceremony with cake and ice cream.", "o": ["tournament", "series", "selection", "afternoon"], "a": 1}, {"q": "Find a SYNONYM for each bold word. News that the principal was a charlatan with no real experience in education or administration caused convulsions at the school board.", "o": ["disturbances", "accusations", "panic", "denial"], "a": 0}, {"q": "Find a SYNONYM for each bold word. The Munjees expatriated to seek better job opportunities and more personal freedom.", "o": ["moved", "hoped", "worked", "promised"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Thousands perished in moments in the holocaust of Mt. Vesuvius's eruption in 79 c.E.", "o": ["misfortune", "lava", "horror", "catastrophe"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Ms. Saegert decreed that only students who volunteered to help the psychology class's experiment would be eligible to waive attendance at the seminar.", "o": ["proclaimed", "ordered", "hinted", "requested"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Life as a cadet is exacting, with demerits tallied for the smallest infraction.", "o": ["compliance", "mistake", "skill", "detail"], "a": 0}, {"q": "Find an ANTONYM for each bold word. A true despot never sullies his hands with the details but rather dispatches his minions to do his dirty work.", "o": ["underlings", "followers", "superiors", "partners"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Transylvanian Prince Vlad Dracolya \"The Impaler \" was as sanguinary a tyrant as ever lived, and he may even have been the prototype for Bram Stoker's Count Dracula.", "o": ["cruel", "demented", "kind", "selfless"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Judith Tarr's attention to detail makes her novels rich with verisimilitude, often making her readers feel as if they have been transported to the time and place of the story.", "o": ["realism", "fantasy", "action", "suspense"], "a": 1}, {"q": "To convulse involves which of the following?", "o": ["dreaming", "breathing", "eating", "shaking"], "a": 3}, {"q": "Which of your senses would be most offended by something that is fetid?", "o": ["sight", "smell", "taste", "hearing"], "a": 1}, {"q": "Which of the following is most likely to be described as sanguinary?", "o": ["a war", "a party", "a cookout", "a shower"], "a": 0}, {"q": "Which of the following could be described as staccato?", "o": ["tone", "melody", "rhythm", "lyrics"], "a": 2}, {"q": "Where is a thespian most at home?", "o": ["at the library", "in a museum", "in the kitchen", "on stage"], "a": 3}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

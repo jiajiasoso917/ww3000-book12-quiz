@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Final Test 1 (Lessons 1&ndash;20)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Final Test 1 (Lessons 1&ndash;20)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: F1 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>Modern Brides with Ancient Ties</h2>
+    <p>Socially and legally recognized unions binding the lives and fates of men and women in marriage date back to ancient Egypt, Rome, and Israel. In seventh-century England, the fathers of Anglo-Saxon brides summoned the townspeople in a public <b>convocation</b> called a &ldquo;bewedding,&rdquo; where the groom and his family offered guarantees to the bride&rsquo;s parents that she would be looked after. The modern Western ceremony has its origins in the Council of Trent&rsquo;s 1563 decree that weddings should take place before a priest and witnesses. The state became formally involved in recognizing marriage with Lord Hardwicke&rsquo;s Marriage Act in England in 1753. Despite the relatively recent formalization of the technical aspects of getting married, many modern traditions are much older.</p>
+    <p>Since early Roman times, the cake has been a central part of the wedding celebration. A thin loaf was broken over the bride&rsquo;s head at the close of the <b>nuptial</b> ceremony to symbolize fertility. The guests eagerly retrieved the crumbs as good luck charms. This tradition evolved and spread to England during the Middle Ages; wedding guests brought small confections and stacked them together, and it became traditional for the couple to kiss over a small cluster of cakes. Later, a clever baker decided to amass these small cakes and cover them with frosting. Thus, the tiered wedding cake was born.</p>
+    <p>Another food-related tradition is throwing rice at the newlyweds. In Western cultures, rice symbolizes Cupid&rsquo;s arrows striking the bride and groom, causing them to fall into everlasting love. In the East, throwing rice means, &ldquo;May you always have a full pantry.&rdquo; In some countries, dried fruit or wheat replaced rice as the symbol of a <b>fecund</b> union.</p>
+    <p>Many of the objects associated with weddings were first worn or carried as <b>talismans</b> to protect the couple against doom. Ancient Greek and Roman brides wore veils as one <b>stratagem</b> to thwart evil spirits that might wish them harm. Later, in arranged marriages, veils were worn to prevent the groom from seeing the bride before she was his wife. In addition to representing a woman&rsquo;s marital status and her husband&rsquo;s wealth, the wedding ring was also worn for protection. Made first of vines, then iron, then gold, the ring has been worn on the third finger of the left hand since ancient Greeks first placed it there, believing that the &ldquo;vein of love,&rdquo; which flowed directly to the heart, was in that finger.</p>
+    <p>The wedding bouquet also originated in a belief in protective magic. In ancient times, brides covered themselves with large assortments of herbs, not to adorn themselves in a <b>narcissistic</b> way but in an attempt to ward off evil. The custom slowly evolved, first into the practice of carrying flowers that represented certain characteristics the bride hoped for in her marriage, then into the ornamental bouquets that are customary <b>appurtenances</b> at today&rsquo;s weddings. The <b>cacophonous</b> ringing of a bell was to frighten away evil spirits as the new couple was introduced.</p>
+    <p>Although contemporary bridal showers are full of <b>jocularity</b>, legend has it that the first bridal shower was given for a bride with a broken heart. She intended to marry a poor miller, and her father withheld her dowry in anger. Fearing the couple&rsquo;s <b>despoliation</b>, the groom&rsquo;s friends pitched in and &ldquo;showered&rdquo; the bride with gifts of necessities for their new home.</p>
+    <p>Modern couples may marry without clergy, cake, veils, flowers, or friends, without fear of <b>desecrating</b> their wedding rites. Some couples may include any or all of these customs with <b>insouciance</b> for their relevance. Still others embrace the traditions that span the ages, carrying protection and good wishes for those beginning their new lives together.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "F1";
+const LESSON_NUM = 111;
+const NO_SHUFFLE = true;
+const RESULT_LABEL = "Final Test 1";
+const QUESTIONS = [{"q": "As used in the first paragraph, <b>convocation</b> most nearly means", "o": ["ceremony.", "meeting.", "notice.", "celebration."], "a": 1}, {"q": "In the second paragraph, <b>nuptial</b> most closely relates to", "o": ["weddings.", "religion.", "medical.", "typical."], "a": 0}, {"q": "An ANTONYM for <b>fecund</b> is", "o": ["temporary.", "happy.", "fertile.", "barren."], "a": 3}, {"q": "A SYNONYM for <b>stratagem</b> is", "o": ["trend.", "disguise.", "scheme.", "diversion."], "a": 2}, {"q": "In this passage, <b>talisman</b> describes something with", "o": ["deadly force.", "sentimental value.", "great worth.", "magical powers."], "a": 3}, {"q": "As used in the fifth paragraph, <b>narcissistic</b> is least related to which of the following?", "o": ["modesty", "admiration", "oneself", "vanity"], "a": 0}, {"q": "As used in the fifth paragraph, the word <b>appurtenances</b> means", "o": ["symbols.", "accessories.", "charms.", "heirlooms."], "a": 1}, {"q": "An ANTONYM for <b>cacophonous</b> is", "o": ["loud.", "joyous.", "harmonious.", "solemn."], "a": 2}, {"q": "Which is NOT a SYNONYM for <b>jocularity</b>?", "o": ["playfulness", "generosity", "merriment", "joking"], "a": 1}, {"q": "An ANTONYM for <b>despoliation</b> is", "o": ["vandalism.", "demand.", "endowment.", "plunder."], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 12 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 12 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L12 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L12";
+const LESSON_NUM = 12;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Chief Moore insisted on being apprised of developments in the case every 30minutes, even if nothing had changed.", "o": ["informed", "warned", "relieved", "asked"], "a": 0}, {"q": "Find a SYNONYM for each bold word. We decided we had better put our colloquy on hold when the lights went down and the other movie patrons started to shush us.", "o": ["routine", "argument", "joke", "dialogue"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Applying watercolors is not a single event but a process made up of many discrete steps.", "o": ["small", "rewarding", "separate", "challenging"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Dr. Browning spent several class periods elucidating Yeats's \"The Second Coming\" but it was worth it when, on the third day, he saw that we understood and appreciated the poem.", "o": ["dissecting", "analyzing", "explaining", "correcting"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Ilsa found that Beethoven's Ninth Symphony made her lachrymose, not because it was sad, but because it was overwhelmingly joyful.", "o": ["tearful", "melancholic", "ebullient", "ecstatic"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The class made so cogent a case for an optional final that they prevailed.", "o": ["convincing", "weak", "compelling", "desperate"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Even the seasoned investigator was shocked at the depravity of the crime.", "o": ["scope", "innocence", "morality", "violence"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Acid rain had so effaced the statue's features that it was like a ghost of its former grandeur.", "o": ["enhanced", "degraded", "eroded", "discolored"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Nathan knew he should seek help when he noticed that he had morbid thoughts related to practically every event in his daily routine.", "o": ["depressing", "charitable", "noble", "cheerful"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Moira found that inhaling camomile and ginger steam had a palliative effect on her cough.", "o": ["aggravating", "soothing", "therapeutic", "amplifying"], "a": 0}, {"q": "An inferno is most related to what element?", "o": ["earth", "air", "fire", "water"], "a": 2}, {"q": "What does an omniscient person know?", "o": ["nothing", "literature", "calculus", "everything"], "a": 3}, {"q": "Which of the following is least likely to be described as infernal?", "o": ["battlefield", "desert", "resort", "prison"], "a": 2}, {"q": "Which of the following is most likely to be thought of as a preternatural ability?", "o": ["mind reading", "hand walking", "whistling", "public speaking"], "a": 0}, {"q": "A salutary effect on one's health is", "o": ["alarming.", "wholesome.", "temporary.", "miraculous."], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

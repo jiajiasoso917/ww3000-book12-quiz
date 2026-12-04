@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Final Test 4 (Lessons 1&ndash;20)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Final Test 4 (Lessons 1&ndash;20)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: F4 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>The FDA and the Infomercial</h2>
+    <p>Would you believe that the Food and Drug Administration and infomercials both developed in response to the same relic of American life? One is a reaction to, and the other a descendant from, the traveling medicine show.</p>
+    <p>The medicine show was a form of <b>peripatetic</b> entertainment that flourished in rural America in the late nineteenth and early twentieth centuries. It combined free amusement with the sale of mysterious <b>nostrums</b>. A typical two-hour show might feature magic, comedy, music, acrobats, sword swallowers, and mind readers, in addition to the centerpiece of the entertainment: the doctor-delivered lecture and pitch. With neither a reputable local apothecary to provide <b>palliatives</b> nor much novelty to break the monotony of life, local audiences flocked to the shows for remedies to both problems.</p>
+    <p>Medicine show &ldquo;doctors&rdquo; were <b>prolix</b> performers who never used one word when they could use five. They used elegant, eloquent, almost musical speech to <b>declaim</b> the wonders of their product, all for the goal of making a sale. They also dressed as members of the cultures reputed to possess special medicinal talents, from the Quaker Man of Science to the Oriental Mystic to Native American Shamans. In addition to their persuasive monologues and impressive costumes, the pitchmen often resorted to outright <b>chicanery</b>, with fake testimonials or company members planted in the audience to get the sales started. The pitchmen were typically <b>charlatans</b> and the effects of their tonics were <b>nugatory</b>. Audiences, however, left happy with their 50-cent bottles of hope. If they found later that the &ldquo;cure-all&rdquo; was more of a &ldquo;cure-not,&rdquo; the show had already moved on, leaving them with little <b>recourse</b>.</p>
+    <p>One of the most successful of all the medicine shows was the Kickapoo Indian Medicine Company, which was organized in 1881 and at its peak sent out some seventy-five carnival companies annually. In the 1890s, a cowboy named Clark Stanley sold a product called &ldquo;Snake Oil Liniment&rdquo; that was reputedly &ldquo;good for man and beast.&rdquo; He claimed it had a <b>salutary</b> effect on everything from frostbite to ankle sprains to toothaches. His &ldquo;snake oil&rdquo; became synonymous with any product that promises more than it could possibly deliver.</p>
+    <p>Most liniments and tonics contained a standard range of ingredients, including alcohol, mustard oil, red pepper, camphor, sassafras oil, gasoline, ammonia, chloroform, turpentine, and clove oil. A <b>fetid</b> odor, a bitter taste, and a stinging sensation of the skin convinced buyers that the product was working to prevent flu, relieve <b>torpor</b>, or cure cancer. The <b>nostrums</b> often won <b>encomiums</b> from their purchasers; they felt better and thus believed they had been helped rather than swindled.</p>
+    <p>Soon after the turn of the twentieth century, Collier&rsquo;s magazine launched a campaign to end what it deemed &ldquo;The Great American Fraud&rdquo; of medicine shows. Implementation of the Pure Food and Drug Act in 1907 forced many medicines off the market and compelled others to change their advertising, product content, or both. It created the organization that now oversees all products making any claim of medicinal benefit to the United States populace. With the dawning popularity of broadcast media, product pitchers brought their shows off the road and into the studio, where they have been making their pitches over the radio and television airwaves ever since.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "F4";
+const LESSON_NUM = 114;
+const NO_SHUFFLE = true;
+const RESULT_LABEL = "Final Test 4";
+const QUESTIONS = [{"q": "In this passage, <b>peripatetic</b> means", "o": ["illegal.", "traveling.", "renowned.", "esteemed."], "a": 1}, {"q": "In the second paragraph, the word <b>nostrums</b> refers to", "o": ["remedies.", "talismans.", "weapons.", "pastries."], "a": 0}, {"q": "As used in the second paragraph, what do <b>palliatives</b> do?", "o": ["sympathize", "cure", "relieve", "diagnose"], "a": 2}, {"q": "A <b>prolix</b> performer is", "o": ["wordy.", "taciturn.", "confusing.", "educated."], "a": 0}, {"q": "An ANTONYM for <b>declaim</b> is", "o": ["chant.", "sing.", "orate.", "whisper."], "a": 3}, {"q": "A SYNONYM for <b>chicanery</b> is", "o": ["deception.", "threats.", "coercion.", "flattery."], "a": 0}, {"q": "In the third paragraph, the word <b>charlatans</b> refers to", "o": ["doctors.", "believers.", "impostors.", "inventors."], "a": 2}, {"q": "An ANTONYM for <b>nugatory</b> is", "o": ["effective.", "destructive.", "absent.", "gradual."], "a": 0}, {"q": "As used in the third paragraph, <b>recourse</b> means", "o": ["source of help.", "hope of retribution.", "need for medicine.", "trace of pride."], "a": 0}, {"q": "An ANTONYM for <b>salutary</b> is", "o": ["enhancing.", "harmful.", "minimizing.", "soothing."], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

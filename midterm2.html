@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Midterm Test 2 (Lessons 11&ndash;20)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Midterm Test 2 (Lessons 11&ndash;20)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: M2 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>Delighted by Dolphins</h2>
+    <p>A 1960s television show called Flipper first introduced many landlocked Americans to a fun-loving, friendly marine mammal, the dolphin. The dolphin is its own best ambassador, as people become more charmed and concerned about them the more they learn. The bottlenose dolphin, a <b>cetacean</b>, is found in the <b>brackish</b> waters of the world&rsquo;s oceans, as well as some freshwater estuaries of some large rivers in Asia and South America. Dolphins are often confused with porpoises, but are distinguishable by their more slender bodies and beaklike snouts. They should also not be mistaken for the dolphin-fish, also called &ldquo;mahi mahi.&rdquo;</p>
+    <p>As mammals, dolphins are air breathing and <b>viviparous</b>. A <b>dorsal</b> &ldquo;blow hole&rdquo; allows the animal to exhale air and vapor from its lungs, as well as to hold its breath for up to ten minutes while diving. The bottlenose dolphin mates in spring and summer. Gestation lasts up to twelve months, after which the young are nursed for more than a year. They are carnivores and feed on herring, sardines, and other fish. In the wild, they can live thirty years or more. They are dark gray or brown on top with pale bellies, grow to up to twelve feet in length, and are capable of swimming in bursts at speeds of up to twenty-two miles per hour.</p>
+    <p>Bottlenose dolphins are playful and intelligent and have won over millions of fans at marinelands and aquariums, where they perform with great <b>élan</b> to the delight of the crowds. Following cues from an <b>acolyte</b>, they give performances <b>replete</b> with acrobatic leaps through hoops, demonstrations of flipper-eye coordination, audience interaction, and displays of camaraderie acting as surfboards for their trainer friends.</p>
+    <p>In addition to their showmanship, their apparent ability to communicate with sounds such as whistles and clicks makes them fascinating to scientists and animal-lovers alike. Scientists believe that the ratio of an animal&rsquo;s brain weight to spinal cord weight is a rough indication of its intelligence. A fish&rsquo;s brain weighs less than its spinal cord; a cat&rsquo;s is about five times as heavy; a human&rsquo;s is about fifty times as heavy; and a bottlenose dolphin&rsquo;s is about forty times as heavy. Extensive studies of their <b>cognitive</b> abilities as well as their emotional <b>acumen</b> keep researchers occupied. One study has discovered that dolphins are able to imitate human speech, and another demonstrated that, like bats, dolphins apparently find their way around using sound waves for echolocation.</p>
+    <p>Tales of dolphins&rsquo; <b>beneficent</b> relationships with humans date back to classical literature. Plutarch recounted the story of Telemachus, son of Odysseus, being rescued by a dolphin. While stories such as this are easy to dismiss as legends, modern science seems to bear out the sea mammal&rsquo;s playful and gentle nature not only with humans, but with other species as well. They seem to enjoy playing pranks on their fellow sea-dwellers, like stealing tail feathers from pelicans and turning turtles onto their backs.</p>
+    <p>Dolphins usually congregate in large herds, often numbering in the hundreds. The species is often sighted playing around the bow of oceangoing vessels and is associated with schools of tuna. Dolphins are known to lead tuna to escape from purse-seine nets, but far more common is for both groups to be caught. Tuna fishers have noticed the relationship between tuna and dolphins, and have targeted herds of dolphins for the tuna that are often found below, an <b>internecine</b> practice that had led to the needless deaths of millions of dolphins. Though the dolphin is not endangered, its friends were appalled and <b>execrated</b> the practice, ultimately leading Congress to <b>abrogate</b> the importation of tuna caught using methods that destroyed dolphins. Unfortunately, the laws have no jurisdiction outside of the United States. Will the strength of the dolphins&rsquo; personalities, with their humor, generosity, and mysteries, be enough to protect them around the world?</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "M2";
+const LESSON_NUM = 102;
+const NO_SHUFFLE = true;
+const RESULT_LABEL = "Midterm Test 2";
+const QUESTIONS = [{"q": "Which of the following is considered a <b>cetacean</b>?", "o": ["octopus", "shark", "whale", "lobster"], "a": 2}, {"q": "In the first paragraph, <b>brackish</b> describes water that is", "o": ["tropical.", "cold.", "deep.", "salty."], "a": 3}, {"q": "<b>Viviparous</b> refers to animals that do which of the following?", "o": ["give birth to live young", "eat members of their own species", "hunt in packs", "live both on land and in water"], "a": 0}, {"q": "In the second paragraph, <b>dorsal</b> refers to", "o": ["the back.", "the head.", "the front.", "the tail."], "a": 0}, {"q": "In this passage, <b>élan</b> describes", "o": ["playful humor.", "strict precision.", "lively style.", "professional dedication."], "a": 2}, {"q": "A SYNONYM for <b>acolyte</b> as used in the third paragraph is", "o": ["assistant.", "director.", "monitor.", "routine."], "a": 0}, {"q": "An ANTONYM for <b>replete</b> as used in the third paragraph is", "o": ["full.", "lacking.", "punctuated.", "daring."], "a": 1}, {"q": "A SYNONYM for <b>cognitive</b> is", "o": ["physical.", "mental.", "rational.", "emotional."], "a": 1}, {"q": "Which is NOT a SYNONYM for <b>acumen</b>?", "o": ["shrewdness", "intelligence", "generosity", "wisdom"], "a": 2}, {"q": "<b>Beneficent</b> refers to something that does", "o": ["evil.", "damage.", "tricks.", "good."], "a": 3}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

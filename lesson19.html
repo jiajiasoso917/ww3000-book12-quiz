@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 19 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 19 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L19 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L19";
+const LESSON_NUM = 19;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. His fondness for sugar cane earned Ralph Jordan the appellation \"Shug\"", "o": ["byline", "misnomer", "reputation", "nickname"], "a": 3}, {"q": "Find a SYNONYM for each bold word. In their decades of conjugal life, Mick had never learned which flowers were Trina's favorites.", "o": ["adult", "married", "domestic", "romantic"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Molly threw a garden party every spring as her roses came into efflorescence.", "o": ["denouement", "glory", "season", "bloom"], "a": 3}, {"q": "Find a SYNONYM for each bold word. The students are all required to prepare an exegesis on a well-known poem as an assignment for literature class.", "o": ["interpretation", "monologue", "presentation", "introduction"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Padraig had limned the layout of the town so precisely that Hugh was able to find his way as though he had been there a thousand times before.", "o": ["photographed", "mapped", "described", "planned"], "a": 2}, {"q": "Find an ANTONYM for each bold word. On days as lovely as today, Georgia wanted nothing more than to picnic among the efflorescent wildflowers.", "o": ["blooming", "withering", "colorful", "bursting"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Mencken's mordant criticism of the southern American culture was ironic in that he was, himself, a southerner.", "o": ["sarcastic", "gentle", "insightful", "inappropriate"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The seniors dreaded having to sit through another assembly led by Mr. Fu, the school's most prolix speaker.", "o": ["terse", "boring", "long-winded", "riveting"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Tamara had considered Keeley her nemesis ever since Keeley beat her in their first student government election.", "o": ["ally", "enemy", "benchmark", "friend"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Those who didn't know her better found Phoebe to be taciturn, when she was really just shy.", "o": ["stern", "amusing", "quiet", "reluctant"], "a": 1}, {"q": "What is a didactic person overly inclined to do?", "o": ["moralize", "argue", "sleep", "exercise"], "a": 0}, {"q": "Which of the following is least related to effulgence?", "o": ["radiance", "splendor", "camouflage", "brilliance"], "a": 2}, {"q": "Which of the following is least likely to be considered a literary genre?", "o": ["science fiction", "romance", "advertising", "history"], "a": 2}, {"q": "Which of the following best describes a culture's mores?", "o": ["They are morally binding.", "They are creatively stifling.", "They are legally required.", "They are pertinent and fitting."], "a": 0}, {"q": "What does a nemesis do?", "o": ["prevents progress", "decides fates", "protects reputations", "inflicts retribution"], "a": 3}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

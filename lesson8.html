@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 8 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 8 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L8 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L8";
+const LESSON_NUM = 8;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. The diet of aboriginal Americans was heavily dependent on corn.", "o": ["nomadic", "displaced", "colonial", "native"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Hats and gloves stopped being standard appurtenances for ladies' daywear in the 1960s.", "o": ["accessories", "necessities", "fashions", "requirements"], "a": 0}, {"q": "Find a SYNONYM for each bold word. As a dry run with the equipment, the family bivouacked in the backyard.", "o": [". landscaped", "cooked", "camped", "vacationed"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The Better Business Bureau may be able to provide recourse to dissatisfied consumers.", "o": ["refunds", "help", "solace", "attorneys"], "a": 1}, {"q": "Find a SYNONYM for each bold word. The ship's galley was replete with everything from caviar to marshmallows.", "o": ["impressive", "depleted", "prepared", "supplied"], "a": 3}, {"q": "Find an ANTONYM for each bold word. The repeal of the Volstead Act in 1933 abrogated Prohibition.", "o": ["initiated", "extended", "verified", "legitimized"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The lovely Art Deco railway station languished in desuetude for years after train service into the city stopped, until it was revived as a shopping center.", "o": ["neglect", "utilization", "obscurity", "disfavor"], "a": 1}, {"q": "Find an ANTONYM for each bold word. So that no one would misapprehend the new system, Collins sent memos with diagrams to all the staff members.", "o": ["mock", "embrace", "resist", "understand"], "a": 3}, {"q": "Find an ANTONYM for each bold word. With Katie's wedding just days away and her original baker ill, she was frantic to find a purveyor of sweets for the bridal brunch.", "o": ["producer", "consumer", "supplier", "transporter"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Since winning the battle with the city council and receiving a waiver on the local noise ordinance, Matt has decided it was a victory in principle and no longer wants to practice his tuba late at night.", "o": ["citation", "reprieve", "fine", "compliment"], "a": 0}, {"q": "Which of the following is not a cetaceous animal?", "o": ["a whale", "a dolphin", "a turtle", "a porpoise"], "a": 2}, {"q": "Which of the following characteristics makes a mawkish beverage unpleasant?", "o": ["bitterness", "temperature", "carbonation", "sweetness"], "a": 3}, {"q": "A parochial school is most closely related to a", "o": ["church.", "farm.", "park.", "pond."], "a": 0}, {"q": "Which of the following is least likely to be described as a leviathan?", "o": ["a whale", "an ocean", "a mouse", "a mansion"], "a": 2}, {"q": "How do people likely feel about things they decry?", "o": ["critical", "curious", "confused", "congratulatory"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

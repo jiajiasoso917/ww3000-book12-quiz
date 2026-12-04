@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 15 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 15 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L15 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L15";
+const LESSON_NUM = 15;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Edward R. Murrow was the archetype broadcast journalist.", "o": ["legendary", "original", "ultimate", "pioneering"], "a": 1}, {"q": "Find a SYNONYM for each bold word. When she was ill, the responsibility of feeding Grandmother's cats devolved upon me.", "o": ["passed", "arose", "alternated", "belonged"], "a": 0}, {"q": "Find a SYNONYM for each bold word. The sisters were left to find an equitable arrangement for sharing the car without any help from their father.", "o": ["written", "detailed", "agreeable", "fair"], "a": 3}, {"q": "Find a SYNONYM for each bold word. The exigencies of storm preparedness involve stocking up on canned goods, fresh water, and flashlight batteries.", "o": ["litany", "indulgences", "requirements", "appurtenances"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Vernal sights, smells, and sounds area welcome respite after months of drab gray.", "o": ["summer", "fall", "winter", "spring"], "a": 3}, {"q": "Find an ANTONYM for each bold word. The story of King Arthur and the Holy Grail depicts the quest archetype.", "o": ["pattern", "legend", "anomaly", "formula"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Wilson's checkered life has taught him that nothing is as constant as change.", "o": ["stable", "extravagant", "flighty", "unpredictable"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Alton is so consumed by the minutiae of planning the party, I'm afraid he won't be able to relax and enjoy all his hard work.", "o": ["details", "nuances", "highlights", "overview"], "a": 3}, {"q": "Find an ANTONYM for each bold word. A motley crowd gathers at our dinner table every Thanksgiving because my mother can't bear the thought of anyone having nowhere to go.", "o": ["uniform", "varied", "merry", "stoic"], "a": 0}, {"q": "Find an ANTONYM for each bold word. We took care to prepare a professional-level prospectus for potential investors in our design business.", "o": ["document", "photo", "report", "description"], "a": 1}, {"q": "Which of the following is most likely to be considered an anachronism in a movie about the old West?", "o": ["a horse", "a rifle", "a stoplight", "an apron"], "a": 2}, {"q": "What do carcinogenic substances lead to?", "o": ["addiction", "cancer", "enlightenment", "health"], "a": 1}, {"q": "What is represented by a cornucopia?", "o": ["a bear claw", "a rabbit foot", "a goat horn", "a fish head"], "a": 2}, {"q": "According to a fatalistic outlook, what controls everything?", "o": ["fate", "self", "deity", "nature"], "a": 0}, {"q": "Gustatory relates to what?", "o": ["responsibility", "vigor", "beauty", "taste"], "a": 3}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

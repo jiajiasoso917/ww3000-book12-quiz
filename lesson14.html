@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 14 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 14 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L14 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L14";
+const LESSON_NUM = 14;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Sheri concocted the elaborate canard to keep Ricardo occupied until it was time to take him to the surprise party.", "o": ["scheme", "story", "agenda", "project"], "a": 1}, {"q": "Find a SYNONYM for each bold word. We should all be flattered that Joel has deigned to spend the holiday with us at the cabin.", "o": ["condescended", "agreed", "decided", "abjured"], "a": 0}, {"q": "Find a SYNONYM for each bold word. While I try to be as good a neighbor as possible, I will not allow Jim to foist this St. Bernard on me for the month of his vacation.", "o": ["lend", "abdicate", "impinge", "impose"], "a": 3}, {"q": "Find a SYNONYM for each bold word. I was embarrassed when I realized I had misconstrued my boss's polite inquiry about my holiday plans as an invitation to tell her every detail about my family's traditions.", "o": ["embraced", "ignored", "misinterpreted", "understood"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The prize-winning poodle has an overweening air, as if he understands that he is a champion.", "o": ["coy", "proud", "majestic", "playful"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The chocolate pudding had an acerbic taste after I burned it on the stove.", "o": ["sour", "bitter", "sweet", "salty"], "a": 2}, {"q": "Find an ANTONYM for each bold word. The ordinarily unpolished and goofy Marcel suddenly became debonair when he put on his tuxedo.", "o": ["awkward", "charming", "elegant", "aloof"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Even though we find his music insipid, Jeanne and I turn out to support our friend Russ every time he performs.", "o": ["predictable", "pretentious", "overbearing", "exciting"], "a": 3}, {"q": "Find an ANTONYM for each bold word. The repartee in His Girl Friday makes it an apposite example of the romantic comedy.", "o": ["monologue", "dialogue", "sparring", "tension"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Bob was dismayed to find the svelte physique of his youth was disappearing along with his hair.", "o": ["athletic", "unkempt", "portly", "lean"], "a": 2}, {"q": "In what age range is dotage most likely to occur?", "o": ["0-20 years", "20-50 years", "50-70 years", "70-90 years"], "a": 3}, {"q": "Which of the following sentiments is a paean least likely to express?", "o": ["hatred", "joy", "praise", "appreciation"], "a": 0}, {"q": "Which of the following emotions is most closely related to repine?", "o": ["anger", "grief", "contempt", "surprise"], "a": 1}, {"q": "Which of the following is most concerned with sartorial matters?", "o": ["a butcher", "a journalist", "a tailor", "a dentist"], "a": 2}, {"q": "Which of the following character traits is most associated with narcissism?", "o": ["vanity", "generosity", "patience", "rectitude"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

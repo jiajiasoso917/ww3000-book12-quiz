@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 18 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 18 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L18 &nbsp;·&nbsp; Questions: 17 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L18";
+const LESSON_NUM = 18;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. It seems that several of my friends have a notable relative, but my family doesn't seem to be consanguineous to anyone famous.", "o": ["related", "important", "contemporary", "associated"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Benji was in his teens before he could sleep without worrying that there was a ghoul in his closet.", "o": ["gnome", "clown", "monster", "thief"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Daniel was allowed to play in the backyard after school as long as it didn't infringe upon his sister's studious concentration.", "o": ["encroach", "obey", "interrupt", "diminish"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Maya always dreamed of having her nuptials on a yacht.", "o": ["interview", "job", "apartment", "wedding"], "a": 3}, {"q": "Find a SYNONYM for each bold word. The onus of getting an \"A\" is on the student, not the teacher.", "o": ["ability", "burden", "difficulty", "risk"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Protocol for Sunday dinner at Aunt Myrtle's demands that every person must sample every dish at least once.", "o": ["etiquette", "tradition", "rudeness", "pressure"], "a": 0}, {"q": "Find an ANTONYM for each bold word. After several abortive attempts to get the car started, Joel called Dennis for a ride to school.", "o": ["gaunt", "huge", "healthy", "wraithlike"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Emma lost so much weight battling the flu that she was beginning to look cadaverous.", "o": ["gaunt", "huge", "healthy", "wraith like"], "a": 2}, {"q": "Find an ANTONYM for each bold word. While definitely cerebral, the lecture on the history of mathematics was very interesting.", "o": ["imaginative", "emotional", "intellectual", "esoteric"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Lassitude affects Texans in August as much as it does Minnesotans in February.", "o": ["fatigue", "boredom", "energy", "irritability"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Kara was surprised to learn that taking Spot off her leash at the park infringed on animal control ordinances.", "o": ["affected", "obeyed", "snubbed", "violated"], "a": 1}, {"q": "One who arrogate shas what right to do so?", "o": ["none", "hereditary", "legal", "eminent domain"], "a": 0}, {"q": "Comatose describes a profound state of what?", "o": ["enlightenment", "deprivation", "unconsciousness", "bliss"], "a": 2}, {"q": "To what does nadir refer?", "o": ["the lowest point", "the smallest amount", "the weakest link", "the oldest example"], "a": 0}, {"q": "Protocol refers to what?", "o": ["good breeding", "standard procedure", "atypical behavior", "bad taste"], "a": 1}, {"q": "Which of the following groups is most likely to be refractory?", "o": ["honor students on a campus visit", "dog sled team", "preschoolers at a party", "flock of sheep"], "a": 2}, {"q": "What color is most associated with being sanguine?", "o": ["red", "blue", "green", "yellow"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

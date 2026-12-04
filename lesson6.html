@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 6 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 6 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L6 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L6";
+const LESSON_NUM = 6;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Coffee develops a brackish taste if it stays on the warmer for too long.", "o": ["aromatic", "unpleasant", "acidic", "strong"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Da Vinci had an astonishingly fecund mind, excelling at painting, sketching, and sculpting, as well as architecture and engineering.", "o": ["powerful", "scattered", "focused", "creative"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Horror movies often use music to instill presentiment in the audience.", "o": ["calm", "tension", "fear", "foreboding"], "a": 3}, {"q": "Find a SYNONYM for each bold word. The settlement of the American colonies was actuated by Pilgrims seeking freedom from religious persecution.", "o": ["triggered", "halted", "researched", "invented"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Mayumi decided to leave the party when several people became inebriated.", "o": ["bored", "excited", "drunk", "dancing"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Kudzu's growth is hardly insidious, as it grows all over the southern U.S. at a rate of up to one foot per day, overtaking billboards and cars with ease.", "o": ["subtle", "obvious", "gradual", "harmful"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Reverence for free speech is endemic among U.S.citizens.", "o": ["uncommon", "important", "widespread", "assumed"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Perry suffered from physical torpor for weeks after he recovered from about of salmonella poisoning.", "o": ["weakness", "energy", "symptoms", "fatigue"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The daguerreotype was a precursor of the photograph.", "o": ["descendant", "her aid", "competitor", "forerunner"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Being shut out in the state championships triggered a dolorous few weeks for the runner-up.", "o": ["miserable", "sorrowful", "joyful", "baneful"], "a": 2}, {"q": "Which of the following is a common characteristic of a dissertation?", "o": ["lengthy", "oral", "esoteric", "boring"], "a": 0}, {"q": "An interloper can best be described as one who does what?", "o": ["runs", "advises", "interferes", "donates"], "a": 2}, {"q": "A torpid intellect is most likely to be which of the following?", "o": ["shrewd", "witty", "sharp", "sluggish"], "a": 3}, {"q": "Which of the following is not a cognitive process?", "o": ["breathing", "remembering", "thinking", "reasoning"], "a": 0}, {"q": "When studying your genealogy, what are you interested in?", "o": ["trees", "diseases", "ancestors", "biology"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

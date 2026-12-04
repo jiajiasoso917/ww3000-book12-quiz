@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 2 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 2 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L2 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L2";
+const LESSON_NUM = 2;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Uncle Willy is fond of guiding his nieces and nephews with colorful apothegms.", "o": ["fables", "treatises", "sayings", "rules"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Todd's conversation leaned more toward gossip than world news and ideas, since he was too interested in people's lives to restrict himself to questions germane to current events.", "o": ["pertinent", "offensive", "central", "oblivious"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Theresa is awakened every morning by the rooster's ineluctable crowing.", "o": ["occasional", "rousing", "melodic", "inevitable"], "a": 3}, {"q": "Find a SYNONYM for each bold word. The students will invoke the teacher's promise of democracy if they feel she has become dictatorial.", "o": ["assert", "deny", "remember", "threaten"], "a": 0}, {"q": "Find a SYNONYM for each bold word. John Wayne is the prototype of the American movie cowboy.", "o": ["opposite", "imitation", "original", "evolution"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Rosa claimed she didn't mean to cast aspersions when she described Russ's music as tedious and predictable.", "o": ["insults", "compliments", "coercions", "impressions"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Dr. Dunn looked forward to the summer hiatus in her teaching schedule.", "o": ["break", "rush", "continuation", "change"], "a": 2}, {"q": "Find an ANTONYM for each bold word. With extra credits at the end of the semester, Jose was absolved of the need to go to summer school.", "o": ["doomed", "freed", "panicked", "depressed"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The professor's coadjutor was responsible for grading the students' assignments.", "o": ["assistant", "pet", "boss", "intern"], "a": 2}, {"q": "Find an ANTONYM for each bold word. DNA testing is bringing about the release of innocent people who have been wrongly immured for years.", "o": ["suspected", "detained", "jailed", "liberated"], "a": 3}, {"q": "To adumbrate something is to foreshadow it in what manner?", "o": ["obviously", "indirectly", "outrageously", "logically"], "a": 1}, {"q": "When does a congenital condition emerge?", "o": ["birth", "childhood", "adolescence", "adulthood"], "a": 0}, {"q": "Where does internecine fighting occur?", "o": ["outside cities", "around targets", "within groups", "under canopies"], "a": 2}, {"q": "Which of the following is a quadrennial event?", "o": ["your birthday", "semester exams", "summer Olympics", "change of seasons"], "a": 2}, {"q": "In which of the following professions is élan most needed?", "o": ["juggling", "accounting", "janitorial work", "gardening"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

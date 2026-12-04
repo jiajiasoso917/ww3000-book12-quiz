@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 5 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 5 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L5 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L5";
+const LESSON_NUM = 5;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. While there was no specific plan for the evening yet, Ross knew there would be ample opportunities to carouse on New Year's Eve.", "o": ["revel", "reflect", "rejoice", "resolve"], "a": 0}, {"q": "Find a SYNONYM for each bold word. If an e-mail says you won a car, you may be the target of chicanery if you don't get all the facts.", "o": ["generosity", "fortune", "deception", "opportunists"], "a": 2}, {"q": "Find a SYNONYM for each bold word. The mayor stooped to an egregious abuse of her power when she appointed friends and relatives to important positions.", "o": ["selfish", "dishonest", "subtle", "flagrant"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Mercenaries are soldiers-for-hire who fight for pay without fealty to any leader or country.", "o": ["faithfulness", "responsibility", "obligation", "authenticity"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Hay fever would trigger paroxysms of sneezing in every part of town when the pollen count was high.", "o": ["epidemics", "attacks", "absences", "injuries"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The brothers' relationship had been contentious ever since they courted the same girl 40 years ago.", "o": ["tense", "aloof", "cooperative", "hostile"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Although most think of a blood feud as a constant state of execration, there were instances of marriage between the Hatfields and the McCoys.", "o": ["hatred", "tolerance", "love", "indifference"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Because of his rectitude, Thom was never even questioned about the vandalism.", "o": ["immorality", "manners", "intellect", "reputation"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Andrew felt that the conditions placed on the writing project stultified his creativity.", "o": ["weakened", "enhanced", "paralyzed", "stifled"], "a": 1}, {"q": "Find an ANTONYM for each bold word. that no one could remember why it started or when.", "o": ["tension", "apathy", "animosity", "alliance"], "a": 3}, {"q": "Where does something that is archaic seem to belong?", "o": ["a library", "the past", "a vault", "a science fiction story"], "a": 1}, {"q": "To dissemble is an attempt to do what?", "o": ["hide the truth", "take something apart", "explain one's actions", "clarify a rumor"], "a": 0}, {"q": "Which of the following is most like a microcosm?", "o": ["a zoo exhibit", "a duck pond", "an ant farm", "a dolphin show"], "a": 2}, {"q": "Pecuniary talents are related to what?", "o": ["plants", "language", "art", "money"], "a": 3}, {"q": "Which of the following requires a stratagem?", "o": ["trapping an enemy", "studying for a test", "curing an illness", "preparing toast"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 9 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 9 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L9 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L9";
+const LESSON_NUM = 9;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. A week without power after the storm turned our living room into a veritable campground.", "o": ["actual", "fantasy", "vacation", "figurative"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Julia Child is renowned in the domain of French cuisine.", "o": ["records", "field", "pantheon", "territory"], "a": 1}, {"q": "Find a SYNONYM for each bold word. A casserole comprises several heterogeneous elements, usually including a meat, a starch, a vegetable, and a sauce.", "o": ["exquisite", "appetizing", "healthy", "varied"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Ajay to re the cartilage in his knee when he took a lateral hit during the rugby match.", "o": ["sideways", "late", "unfair", "low"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Watching the documentary with my cat on my lap, it was hard to imagine that her primeval ancestors made frequent snacks of mine.", "o": ["ferocious", "earliest", "foreign", "hungry"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Susan's dad forbade calumnious talk about classmates not present at the slumber party.", "o": ["complimentary", "personal", "slanderous", "idle"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Enervated from running the marathon, Maria needed help simply climbing a flight of stairs.", "o": ["weakened", "ecstatic", "tired", "strengthened"], "a": 3}, {"q": "Find an ANTONYM for each bold word. The judge was unimpressed by Dave's attempt to exculpate himself; Dave pointed out that he was unfamiliar with traffic laws because he didn't have a driver's license.", "o": ["liberate", "explain", "excuse", "condemn"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Javen felt an infinitesimal pang of stage fright, which was forgotten before the curtain rose.", "o": ["awkward", "enormous", "customary", "tiny"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Kathi's allergy to shellfish is an apposite consideration when planning a meal with her.", "o": ["irrelevant", "cumbersome", "troubling", "important"], "a": 0}, {"q": "Which of the following is most likely to be described as Julius Caesar's domain?", "o": ["Italy", "his palace", "the Roman Empire", "the Forum"], "a": 2}, {"q": "Where are dorsal muscles found?", "o": ["the face", "the feet", "the neck", "the back"], "a": 3}, {"q": "Which of the following is most likely to be cited as the quintessence of a natural wonder?", "o": ["the Grand Canyon", "a dozen roses", "gold jewelry", "the duck-billed platypus"], "a": 0}, {"q": "Which of the following are viviparous?", "o": ["snakes", "eagles", "turtles", "horses"], "a": 3}, {"q": "Which of the following is most likely to be serrated?", "o": ["a wire", "a tree", "a saw", "a jar"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

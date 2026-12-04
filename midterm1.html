@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Midterm Test 1 (Lessons 1&ndash;10)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Midterm Test 1 (Lessons 1&ndash;10)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: M1 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>Westward, Ho!</h2>
+    <p>One day in his first term in office, the third president of the United States, Thomas Jefferson, doubled the size of the nation with the stroke of a pen. Until then, the United States consisted of the land from the Mississippi River to the Atlantic Ocean. Concerned with expanding the new country&rsquo;s commercial trade outlets, the president was trying to buy the port of New Orleans from France. Preparing for war with England and unable to guard his interests in North America, the French ruler Napoleon Bonaparte surprised American negotiators by suddenly offering to include all of the land west of the Mississippi in exchange for $15 million, or about three cents an acre, in a deal known as the Louisiana Purchase. Those against westward expansion were skeptical that one nation could govern an entire continent. Jefferson&rsquo;s political opponents <b>decried</b> the purchase not only as an <b>egregious</b> use of executive power, but also as a waste of money.</p>
+    <p>However, Jefferson&rsquo;s interest in expanding the United States&rsquo; trade opportunities had secretly <b>actuated</b> the exploration of the land beyond the Mississippi even before the Louisiana Purchase. He requested authorization for an expedition from Congress in January 1803 and received it the next month. The Louisiana Purchase treaty was signed two months later, on April 30, 1803.</p>
+    <p>Jefferson&rsquo;s <b>mandate</b> to Meriwether Lewis, whom he chose to lead the exploration, was to find the most direct route from the Missouri River across the continent to the Pacific Ocean for the purposes of commerce. Thomas Jefferson believed the discovery of such a &ldquo;Northwest Passage&rdquo; would allow easy trade with the Orient and would break open the wealth of North America. The mission, called the &ldquo;Corps of Discovery,&rdquo; was launched in May 1804. It was headed by Lewis and his friend William Clark. Their <b>herculean</b> task was to <b>delineate</b> the regions&rsquo; <b>flora</b>, fauna, geography, and inhabitants. This proposal culminated Jefferson&rsquo;s long-standing but quiet plans to explore the <b>leviathan</b> that was the wilderness beyond the Mississippi. Although the president was a scientist and a scholar, he was also a politician who believed expanding the new country&rsquo;s commercial prospects was key to securing it future.</p>
+    <p>Although they set off on their quest well prepared, one vital member of the expedition did not join until later. Sacagawea was born into the Shoshone tribe, but she was captured by the Minnetarres as a child; she later married a Frenchman named Toussaint Charbonneau. The couple joined the expedition as guides when Lewis and Clark reached the Dakotas in the first winter. Various sources note her knowledge of edible foods, useful medicines, and natural <b>bivouacs</b> along the trail. She was strong and courageous. On one occasion, she rescued the records of the expedition from an overturned canoe. However, her <b>forte</b> seems to have been in communicating with the <b>aborigines</b>. She led the party to the Shoshone tribe in the summer of 1805, where she was immediately recognized. Her shrewd sense and good counsel prevailed over her brother&rsquo;s determination to destroy the white explorers for their goods. A common misconception is that <b>animus</b> toward the explorers was <b>endemic</b> among the Native Americans. In truth, with Sacagawea&rsquo;s help, Lewis and Clark were able to foster good relations with most of the people they encountered.</p>
+    <p>Meriwether Lewis and William Clark led a band of some forty soldiers and civilians up the Missouri River, across the Rocky Mountains, and down the Columbia River to the Pacific Ocean, which was first sighted on November 7, 1805. They did not discover the fabled Northwest Passage, but they opened the western frontier for hearty souls who would follow to find untold fortunes&mdash;and to build a country that stretched across a continent.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "M1";
+const LESSON_NUM = 101;
+const NO_SHUFFLE = true;
+const RESULT_LABEL = "Midterm Test 1";
+const QUESTIONS = [{"q": "As used in the first paragraph, <b>decried</b> means", "o": ["endorsed.", "feared.", "criticized.", "ridiculed."], "a": 2}, {"q": "A SYNONYM for <b>egregious</b> is", "o": ["appropriate.", "indignant.", "flagrant.", "subtle."], "a": 2}, {"q": "In the second paragraph, <b>actuated</b> means", "o": ["put into action.", "started discussions.", "made necessary.", "popularized."], "a": 0}, {"q": "As used in the third paragraph, a <b>mandate</b> is a", "o": ["guide.", "challenge.", "request.", "command."], "a": 3}, {"q": "A <b>herculean</b> task, as described in the third paragraph, is least likely to be", "o": ["epic.", "easy.", "complicated.", "dangerous."], "a": 1}, {"q": "A SYNONYM for <b>delineate</b> is", "o": ["describe.", "organize.", "discover.", "preserve."], "a": 0}, {"q": "Which of the following would be considered <b>flora</b>?", "o": ["river", "turtle", "gold", "tree"], "a": 3}, {"q": "Which of the following would be considered a <b>leviathan</b>?", "o": ["insect", "paper clip", "shrub", "planet"], "a": 3}, {"q": "As used in the fourth paragraph, <b>bivouacs</b> are", "o": ["springs.", "herds.", "shelters.", "orchards."], "a": 2}, {"q": "As used in this passage, a <b>forte</b> is something that a person", "o": ["is accustomed to.", "is good at.", "is responsible for.", "is uncomfortable with."], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

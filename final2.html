@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Final Test 2 (Lessons 1&ndash;20)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Final Test 2 (Lessons 1&ndash;20)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: F2 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>Manufactured Rainbows</h2>
+    <p>A mysterious accident seven thousand years ago created the substance that provides comfort, corrects vision, preserves food, and displays information for us every day. Roman historian Pliny the Elder wrote that ancient Phoenician sailors once used blocks of soda to support their cooking pots when they could not find suitable stones on a beach. The <b>infernal</b> heat of the fire turned the sand and soda into molten glass. It must have seemed like magic when the sailors first encountered the substance that would someday be made into windows, eyeglasses, jars, and computer monitors. Yet glass is nothing more than a <b>mélange</b> of grainy sand and soda ash converted into smooth, transparent forms.</p>
+    <p>Adding various metallic oxides to the mix produced different colors of glass. Evidence of both <b>pellucid</b> glass windows and colored glass objects is found throughout the ancient Roman Empire, yet the two techniques were not combined into stained glass windows until around the turn of the first millennium. When Gothic architects started to employ flying buttresses and arches, rather than massive walls, to support twelfth and thirteenth century cathedrals, larger window openings became possible, and the <b>inchoate</b> art of stained glass windows enjoyed its first popularity. The windows consisted of pieces of colored glass held together with strips of lead; finer details were often painted right onto the glass. The windows were extremely expensive and were donated to cathedrals by wealthy patrons. The designs were predominately religious illustrations for the benefit of the mostly illiterate populace. Advances in glass manufacturing made possible bigger windows with a wider variety of colors, but the basic technique of assembling the panels remained largely unchanged for more than five hundred years.</p>
+    <p>In the nineteenth century, American glass innovator Louis Comfort Tiffany revolutionized the use of colored glass. Since his father was Charles Tiffany, the famous jeweler, Louis Tiffany grew up surrounded by beautiful and expensive ornaments. He was fascinated with glass but not satisfied with the glass available at the time. So he experimented with mineral additives to develop a variety of <b>effulgent</b> glass colors and textures. He found that he could produce blue glass by adding cobalt oxide; green by adding iron oxide; violet by adding manganese oxide; red by adding gold, copper, or selenium; amber by adding carbon oxides; and black by adding an <b>amalgam</b> of manganese, cobalt, and iron.</p>
+    <p>A contemporary of Tiffany&rsquo;s, John LaFarge, first developed and patented opalescent glass in the late 1800s, but Tiffany&rsquo;s work <b>subsumed</b> his techniques and popularized the process, fueling a <b>contentious</b> relationship between the two artists.</p>
+    <p>In addition to desiring a greater range of colors, Tiffany wanted to create finer details than was possible with the heavy lead that was used to join the pieces of glass. He adapted the process of using thin, <b>lissome</b> strips of copper as a substitute for lead. This technique allowed construction of intricate sections within windows and lampshades. This was a <b>laudable</b> breakthrough in the history of ornamental glass: all the details could now be designed completely in glass. Tiffany capitalized on this new innovation by designing beautiful lamps, typically having ornate bronze bases and leaded glass shades with floral designs. Tiffany windows soon began to adorn the homes of the American upper-class <b>prodigals</b> like the Vanderbilts and the Astors. The Tiffany style became the <b>cynosure</b> of the American glass movement. It remains the most recognized name in the art form today. The artistry and beauty of designs in colored glass are now enjoyed in affordable decorations in private homes and valued as an expressive medium by amateur artists, as the art has come down from its lofty origins and within the grasp of common people.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "F2";
+const LESSON_NUM = 112;
+const NO_SHUFFLE = true;
+const RESULT_LABEL = "Final Test 2";
+const QUESTIONS = [{"q": "As used in the first paragraph, <b>infernal</b> most nearly means", "o": ["soothing.", "constant.", "transformational.", "hellish."], "a": 3}, {"q": "In the first paragraph, <b>mélange</b> means", "o": ["mixture.", "handful.", "measure.", "product."], "a": 0}, {"q": "As used in the second paragraph, something that is <b>pellucid</b> can best be described as", "o": ["fragile.", "expensive.", "transparent.", "beautiful."], "a": 2}, {"q": "An ANTONYM for <b>inchoate</b>, as used in the second paragraph, is", "o": ["mature.", "revolutionary.", "emerging.", "esoteric."], "a": 0}, {"q": "As used in this passage, <b>effulgent</b> describes all of the following except", "o": ["radiant.", "splendid.", "brilliant.", "precious."], "a": 3}, {"q": "A SYNONYM for <b>amalgam</b>, as used in the third paragraph, is", "o": ["combination.", "selection.", "solution.", "preparation."], "a": 0}, {"q": "In the fourth paragraph, <b>subsumed</b> means", "o": ["outshone.", "included.", "popularized.", "ignored."], "a": 1}, {"q": "An ANTONYM for <b>contentious</b> is", "o": ["competitive.", "bellicose.", "friendly.", "hateful."], "a": 2}, {"q": "Something that is <b>lissome</b> does what easily?", "o": ["conducts", "bends", "molds", "shines"], "a": 1}, {"q": "Something that is <b>laudable</b> is worthy of", "o": ["respect.", "research.", "study.", "praise."], "a": 3}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

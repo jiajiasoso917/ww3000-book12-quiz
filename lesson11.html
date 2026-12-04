@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 11 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 11 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L11 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L11";
+const LESSON_NUM = 11;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Allison sought the advice of her confreres regarding the fellowship opportunity in Somalia.", "o": ["professors", "siblings", "colleagues", "classmates"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Mrs. Kelly advised the sitter that if Aiden became fractious, he probably needed a nap.", "o": ["irritable", "drowsy", "affectionate", "despondent"], "a": 0}, {"q": "Find a SYNONYM for each bold word. A car's brakes are nugatory when the car is hydroplaning.", "o": ["forceful", "dangerous", "critical", "useless"], "a": 3}, {"q": "Find a SYNONYM for each bold word. There was palpable excitement in the restaurant as the patrons waited to hear who was the winner of the trip to Ireland.", "o": ["obvious", "subtle", "noisy", "tense"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Paolo is a polemicist when it comes to the value of higher education.", "o": ["antagonist", "skeptic", "advocate", "example"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Though she was seething inside, Kari was careful to state her concerns without fulminating in front of the group.", "o": ["blaming", "judging", "yelling", "placating"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Nils was a welcome addition to any team because of his ability to remain jocular under the most tense of circumstances.", "o": ["lighthearted", "serious", "motivated", "focused"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The proposed holiday 10 p.m.curfew for minors drew obloquy from the community.", "o": ["praise", "denunciation", "confusion", "anger"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Nasir expected his pay to be at parity with the pay of similarly experienced colleagues.", "o": ["increase", "inequality", "change", "curtailment"], "a": 1}, {"q": "Find an ANTONYM for each bold word. Frances is a polemic for the rights of immigrant children.", "o": ["victim", "researcher", "advocate", "opponent"], "a": 3}, {"q": "Which of the following is most likely to be convoked?", "o": ["a wedding", "a committee", "a tournament", "a funeral"], "a": 1}, {"q": "To peruse is most related to what?", "o": ["reading", "writing", "listening", "seeing"], "a": 0}, {"q": "Which of the following best describes a polemical stance?", "o": ["aggressively in favor of", "strangely attracted to", "utterly confused about", "completely undecided about"], "a": 0}, {"q": "What does a supplicant do?", "o": ["pleads", "provides", "obeys", "entertains"], "a": 0}, {"q": "When people temporize, what are they trying to do?", "o": ["keep a beat", "stay cool", "gain time", "make excuses"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

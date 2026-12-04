@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 4 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 4 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L4 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L4";
+const LESSON_NUM = 4;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Jacques was so concerned that his home not appear bourgeois that he purchased furniture on the basis of elan rather than comfort.", "o": ["mediocre", "pretentious", "garish", "dignified"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Archimedes sought empirical evidence that the amount of gold in a crown was constant even though the crown changed shape.", "o": ["theoretical", "observable", "credible", "legal"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Thien tun eschews shrimp, lobster, and clams because he is allergic to shellfish.", "o": ["visits", "curses", "frequents", "avoids"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Company policy mandates a 90-day waiting period before health insurance takes effect.", "o": ["requires", "allows", "suggests", "ignores"], "a": 0}, {"q": "Find a SYNONYM for each bold word. His ostensible reason for running so many errands on the way home was to save time, though we suspected he was really stalling.", "o": ["fantastic", "implied", "apparent", "genuine"], "a": 2}, {"q": "Find an ANTONYM for each bold word. The freelance writer was saved from indigence when a project materialized just before she was evicted.", "o": ["poverty", "boredom", "wealth", "leisure"], "a": 2}, {"q": "Find an ANTONYM for each bold word. World War II prompted the iconoclastic entry of huge numbers of women into the U.S. munitions industry.", "o": ["traditional", "shocking", "liberating", "oppressive"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Adelaide seemed like such a sweet child in front of her parents, but the babysitter found her to be utterly recalcitrant.", "o": ["stubborn", "compliant", "lovable", "demanding"], "a": 1}, {"q": "Find an ANTONYM for each bold word. The school held a banquet to acknowledge the seniors' laudable achievements.", "o": ["honorable", "important", "famous", "shameful"], "a": 3}, {"q": "Find an ANTONYM for each bold word. Rather than becoming disheartened, Franz found the harsh critique of his sculpture risible.", "o": ["serious", "funny", "unjust", "ridiculous"], "a": 0}, {"q": "Which group is considered bourgeois?", "o": ["criminals", "clerics", "middle class", "nobility"], "a": 2}, {"q": "Which of the following is most likely to be considered a credo?", "o": ["Virtue is its own reward.", "I told you so.", "You would if you loved me.", "No one will be admitted without proper l.D."], "a": 0}, {"q": "To expatiate upon a topic is to discuss it how?", "o": ["briefly", "in anger", "in detail", "with patience"], "a": 2}, {"q": "An indigent is without what?", "o": ["education", "support", "debts", "responsibilities"], "a": 1}, {"q": "To regurgitate is an action of which body part?", "o": ["the stomach", "the ear", "the lungs", "the knees"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

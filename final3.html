@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Final Test 3 (Lessons 1&ndash;20)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Final Test 3 (Lessons 1&ndash;20)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: F3 &nbsp;·&nbsp; Questions: 10 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>A Curse on Both Their Houses</h2>
+    <p>The Tug Fork River separates Logan County, West Virginia, and Pike County, Kentucky, providing the backdrop for a <b>quintessential</b> blood feud; the legendary battle between the Hatfields and the McCoys&mdash;which spawned lawless vigilantes and bitter grudges that lasted decades.</p>
+    <p>In Kentucky, the McCoy patriarch was Randolph &ldquo;Randall&rdquo; McCoy, who, with his wife, Sarah, sired nine sons and six daughters who all matured to adulthood, including their daughter, Roseanna. On the West Virginia bank was Captain William Anderson &ldquo;Devil Anse&rdquo; Hatfield. The <b>jocose</b> former Confederate officer was a legend in his own time, thanks to his incredible adventures; tales of his youth depicted him as &ldquo;ready to face the devil,&rdquo; hence the <b>appellation</b> he would carry later in life. Also the father of a large brood, Hatfield, with his wife, Levisa, had four daughters and nine sons. The senior Hatfield and McCoy men had not always been at odds with each other, a situation helped by the fact that their respective statuses were at <b>parity</b> within their <b>domains</b> on the opposite sides of the river.</p>
+    <p>Devil Anse Hatfield, a Southern sympathizer like the McCoys, had formed the Logan Wildcats to protect his home and property when West Virginia was admitted to the Union in 1863. From honorable beginnings, the Wildcats became a group of simple bandits whose actions led to looting on both the Union and Confederate sides. Randall McCoy&rsquo;s brother became the first murder victim in the feud when he returned from a stint in the Union Army; his involvement with the Union side dismayed the Hatfields and the McCoys alike, and though no one was ever tried for the murder, it seems likely that a Logan Wildcat was responsible.</p>
+    <p>Animosity between the clans simmered for years just under the surface but came rushing to the forefront when Roseanna McCoy and Johnse Hatfield fell hard for each other at a local gathering in Kentucky during the 1880 spring elections. The lovebirds stole away from the party to be alone, and when they returned hours later, they found that Roseanna&rsquo;s family had left for home without her. When Johnse suggested that she come home with him, she agreed, staying on as a member of the Hatfield household.</p>
+    <p>Both Randall McCoy and Devil Anse refused to allow the couple to marry, despite Roseanna&rsquo;s <b>supplications</b>. When her family sent for her months later, she returned home. However, she had underestimated how the male McCoys would interpret her actions as a blow to the <b>filial</b> honor of the clan, with disastrous results. One night, a group of McCoys took Johnse prisoner and set out for the Pikeville jail. Roseanna&rsquo;s <b>presentiment</b> told her that Johnse would be killed at the first opportunity, and she rushed to <b>apprise</b> Devil Anse of the danger. With the help of sons and neighbors, he reclaimed his son unharmed. Yet Johnse never returned to Roseanna&mdash;instead, he married her cousin not long after. <b>Lachrymose</b> with shame and betrayal, she went back to her father, who considered her ride to warn the Hatfields an unforgivable <b>infraction</b>. In little more than a year, the Hatfield-McCoy feud would burst into <b>mayhem</b>, and she would not live to see the dust settle on the feud.</p>
+    <p>Roseanna&rsquo;s brothers, Tolbert, Pharmer, and Bud, in an apparently unprovoked attack, killed Devil Anse&rsquo;s brother at the 1882 election. Retaliation came with <b>celerity</b> three days later, when the brothers were shot to death in front of their mother. By the time the <b>sanguinary</b> feud ended around 1891, the McCoy clan had lost nine members, including Roseanna, and the Hatfields had lost five. To stop the bloodshed, governors on both sides of the river became involved to bring those responsible for the lawless behavior to justice.</p>
+    <p>Johnse McCoy was convicted of feud crimes but was pardoned because he saved the life of the lieutenant governor who was attacked during a prison inspection. When the smoke cleared, there remained the greatest irony of all. Despite all the bloodshed around them, both Devil Anse Hatfield and Randall McCoy were unharmed; both lived into their eighties.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "F3";
+const LESSON_NUM = 113;
+const NO_SHUFFLE = true;
+const RESULT_LABEL = "Final Test 3";
+const QUESTIONS = [{"q": "Which of the following is an ANTONYM for <b>quintessential</b>?", "o": ["model", "classic", "humble", "atypical"], "a": 3}, {"q": "<b>Jocose</b>, as used in the second paragraph, most closely means", "o": ["humorous.", "wealthy.", "stern.", "revered."], "a": 0}, {"q": "As used in the second paragraph, <b>appellation</b> most closely means", "o": ["load.", "nickname.", "reputation.", "honor."], "a": 1}, {"q": "An antonym for <b>parity</b>, as used in the second paragraph, is", "o": ["inequality.", "risk.", "elevation.", "even."], "a": 0}, {"q": "Which of the following words also means <b>domain</b>?", "o": ["home", "culture", "family", "realm"], "a": 3}, {"q": "A SYNONYM for <b>supplications</b>, as used in the fifth paragraph, is", "o": ["pleas.", "bribes.", "questions.", "plights."], "a": 0}, {"q": "Which of the following is most related to <b>filial</b>?", "o": ["family", "peer", "dignity", "wrath"], "a": 0}, {"q": "A <b>presentiment</b> concerns what type of situation?", "o": ["common", "distant", "future", "violent"], "a": 2}, {"q": "Which of the following is NOT a SYNONYM for <b>apprise</b>, as used in the fifth paragraph?", "o": ["convince", "inform", "tell", "notify"], "a": 0}, {"q": "A SYNONYM for <b>lachrymose</b> is", "o": ["melancholic.", "mortified.", "enraged.", "humble."], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 20 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 20 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L20 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L20";
+const LESSON_NUM = 20;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Rayenne educed from her symptoms that she was developing bronchitis.", "o": ["imagined", "feared", "concluded", "hoped"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Afterl asked Carla if she had seen Peter, we ran into him by happenstance at a restaurant.", "o": ["design", "chance", "appointment", "surprise"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Wendy believed her grandmother's wedding ring possessed talismanic power to attract love.", "o": ["magical", "scientific", "hypnotic", "magnetic"], "a": 0}, {"q": "Find a SYNONYM for each bold word. Hannah found it unfair that maintaining a 4.0 grade point average did not preclude her from having to take the exit tests.", "o": ["deny", "enforce", "enjoin", "prevent"], "a": 3}, {"q": "Find a SYNONYM for each bold word. The hikers were rapacious for food when they returned from their stay in the wild.", "o": ["tired", "excited", "greedy", "dirty"], "a": 2}, {"q": "Find an ANTONYM for each bold word. The water in the spring-fed pool is maintained at an equable temperature of 58 degrees.", "o": ["variable", "constant", "approximate", "precise"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Police forces were doubled around the courthouse, as they feared that either verdict could prompt mayhem.", "o": ["order", "chaos", "violence", "sorrow"], "a": 0}, {"q": "Find an ANTONYM for each bold word. . 8. The propinquity of the two shops meant that Alan could run both errands almost as quickly as one.", "o": ["large distance", "prime location", "physical closeness", "bitter rivalry"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Juan had lived on a houseboat his entire life and could not fathom moving to a terrestrial home.", "o": ["aquatic", "country", "urban", "humble"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Not only did Ms. Dobias strive to give pellucid instructions for her assignments, but she provided examples as well.", "o": ["clear", "confusing", "exhaustive", "tricky"], "a": 1}, {"q": "To despoil is to remove what?", "o": ["worth", "limitations", "debts", "bars"], "a": 0}, {"q": "How does an insular person respond to new technologies?", "o": ["embraces them", "fears them", "resists them", "questions them"], "a": 2}, {"q": "Which of the following is not a characteristic of something that is parlous?", "o": ["expensive", "uncertain", "risky", "dangerous"], "a": 0}, {"q": "Where does a schism occur?", "o": ["between rivals", "beyond the law", "within a group", "under the radar"], "a": 2}, {"q": "To sublimate one's urges is to do what with them?", "o": ["indulge them", "ignore them", "redirect them", "admit them"], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

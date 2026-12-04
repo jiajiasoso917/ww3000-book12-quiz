@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 12 - Lesson 17 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 12 &mdash; Lesson 17 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L17 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L17";
+const LESSON_NUM = 17;
+const QUESTIONS = [{"q": "Find a SYNONYM for each bold word. Since she was generous enough to pay for his education, Phillip abnegated his claim to any inheritance from Aunt Flora.", "o": ["reiterated", "renounced", "enforced", "expressed"], "a": 1}, {"q": "Find a SYNONYM for each bold word. Frank's career was running a hardware store; making birdhouses was an ancillary enterprise.", "o": ["additional", "diverting", "serious", "secondary"], "a": 3}, {"q": "Find a SYNONYM for each bold word. Having overslept on the first day at the new job, Lewis moved with celerity he hadn't known he could achieve.", "o": ["speed", "precision", "deliberateness", "grace"], "a": 0}, {"q": "Find a SYNONYM for each bold word. I always keep an itinerary when I travel so that I can later recall the details of my trip.", "o": ["memento", "scrapbook", "diary", "tally"], "a": 2}, {"q": "Find a SYNONYM for each bold word. Adjusting to the university milieu is a challenge freshmen must quickly address.", "o": ["environment.", "climate", "routine", "freedom"], "a": 0}, {"q": "Find an ANTONYM for each bold word. Woody feels awkward with the necessary badinage between people who have just met at a party, and so he doesn't enjoy big social events as much as some of his friends.", "o": ["debate", "bonding", "banter", "dialogue"], "a": 0}, {"q": "Find an ANTONYM for each bold word. The lissome gymnast lowered herself into a full split on the balance beam.", "o": ["fragile", "supple", "rigid", "timid"], "a": 2}, {"q": "Find an ANTONYM for each bold word. Some moviegoers forget that they shouldn't be obstreperous in public theaters.", "o": ["obnoxious", "polite", "comfortable", "enthusiastic"], "a": 1}, {"q": "Find an ANTONYM for each bold word. A discount on store merchandise is a perquisite of working in retail.", "o": ["drawback", "benefit", "requirement", "advantage"], "a": 0}, {"q": "Find an ANTONYM for each bold word. My usually staid sister surprised us all by climbing onto the table and leading the line dance.", "o": ["refined", "uncoordinated", "flamboyant", "shy"], "a": 2}, {"q": "To bedizen something is to decorate it in what way?", "o": ["tastefully", "gaudily", "plainly", "temporarily"], "a": 1}, {"q": "Where are you most likely to find a cynosure?", "o": ["along a fault line", "at the edge of a forest", "in the stratosphere", "on a stage"], "a": 3}, {"q": "For whom would an itinerary be most useful?", "o": ["a traveler", "a student", "a resident", "a guest"], "a": 0}, {"q": "Which party benefits from symbiosis?", "o": ["neither", "host", "guest", "both"], "a": 3}, {"q": "Which of the following best describes a tyro?", "o": ["beginner", "apprentice", "professional", "expert"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>
